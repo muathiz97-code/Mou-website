@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #020213;
+  color: #440ed7;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  background: #201d45;
+  border-bottom: 1px solid #393363;
+}
+
+.brand {
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a,
+.phone a {
+  color: #f3f1f6;
+  text-decoration: none;
+}
+
+nav a:hover,
+.phone a:hover {
+  color: #562929;
+}
+
+main {
+  width: min(900px, 90%);
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 90px 15px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #7e3bca;
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+}
+
+h1 {
+  margin: 10px 0;
+  font-size: clamp(2.2rem, 7vw, 4rem);
+  line-height: 1.15;
+}
+
+.hero > p:not(.eyebrow) {
+  color: #423963;
+}
+
+.button,
+button {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 9px;
+  background: #8148c5;
+  color: white;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button {
+  margin-top: 15px;
+}
+
+.button:hover,
+button:hover {
+  background: #9b63dd;
+}
+
+.card {
+  margin: 22px 0;
+  padding: 28px;
+  background: #211f4a;
+  border: 1px solid #393363;
+  border-radius: 16px;
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #e1c7ff;
+}
+
+.real-madrid {
+  margin-top: 18px;
+  padding: 14px;
+  background: #302858;
+  border-radius: 10px;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #65558e;
+  border-radius: 8px;
+  background: #151537;
+  color: white;
+  font: inherit;
+}
+
+input:focus {
+  outline: 2px solid #a76be6;
+}
+
+#form-message {
+  min-height: 24px;
+  margin: 0;
+  color: #c99aff;
+}
+
+.phone {
+  margin-bottom: 0;
+}
+
+footer {
+  padding: 20px;
+  color: #aaa3c0;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .topbar {
+    padding: 16px 5%;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 65px 5px;
+  }
+
+  .card {
+    padding: 22px;
+  }
+}
